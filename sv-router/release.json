@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 47,
-  "versionName": "0.24.0",
-  "size": 483893,
-  "sha256": "e3b0cd3270e2e33189cf217e67038370ba0be5980665726e41c2f96a8dcc304c",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.24.0.apk",
+  "versionCode": 48,
+  "versionName": "0.25.0",
+  "size": 492085,
+  "sha256": "07ea199945f02dd5ca4ff99175230817809794a5bb24f0ad1f86cfd07af06535",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.25.0.apk",
   "reportUrl": ""
 }

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 64,
-  "versionName": "0.29.2",
-  "size": 562025,
-  "sha256": "16733b6f2fb1356407e4ee50f639d3cccf8d4a006492d7ea1d44cfa73be41de8",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.2.apk",
+  "versionCode": 65,
+  "versionName": "0.29.3",
+  "size": 566198,
+  "sha256": "5604343bd69562869605710542e7fd19e87ca931de5c79ddea11033a92ac55f5",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.3.apk",
   "reportUrl": "",
-  "releaseNotes": "Исправлена кнопка «Открыть панель» на TP-Link. Приложение проверяет вход по имени tplinkwifi.net и открывает рабочую страницу через Wi-Fi роутера, даже если на телефоне также включён мобильный интернет."
+  "releaseNotes": "Исправлена кнопка «Открыть панель» на Archer AX11000 V1. Теперь приложение распознаёт страницу входа по имени tplinkwifi.net и при первом открытии, когда модель роутера ещё неизвестна."
 }

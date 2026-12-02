@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 62,
-  "versionName": "0.29.0",
-  "size": 561871,
-  "sha256": "dcba3dfc64ea3503e848991797f856732dcce8adb3df716682c5dd74ccbacd09",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.0.apk",
+  "versionCode": 63,
+  "versionName": "0.29.1",
+  "size": 561948,
+  "sha256": "23a3d1ffbd5bb58d993036b07a9e58bd25baa7dbfae1e22ff058388cefe5df67",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.1.apk",
   "reportUrl": "",
-  "releaseNotes": "Расширена автонастройка домашних роутеров SNR. Добавлены панели EasyWRT 2.3–2.6, SNR-CPE 1.10.11 и архивные Wive-NG 5.2–5.3. Приложение учитывает число радиомодулей и проверяет сохранённые настройки после переподключения."
+  "releaseNotes": "Добавлена автонастройка домашних SNR на EasyWRT 2.3–2.6, SNR-CPE 1.10.11 и Wive-NG 5.2–5.3. Приложение различает поколения EasyWRT и тогда, когда форма входа открывается по отдельному адресу. После переподключения оно проверяет сохранённый профиль."
 }

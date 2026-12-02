@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 63,
-  "versionName": "0.29.1",
-  "size": 561948,
-  "sha256": "23a3d1ffbd5bb58d993036b07a9e58bd25baa7dbfae1e22ff058388cefe5df67",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.1.apk",
+  "versionCode": 64,
+  "versionName": "0.29.2",
+  "size": 562025,
+  "sha256": "16733b6f2fb1356407e4ee50f639d3cccf8d4a006492d7ea1d44cfa73be41de8",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.2.apk",
   "reportUrl": "",
-  "releaseNotes": "Добавлена автонастройка домашних SNR на EasyWRT 2.3–2.6, SNR-CPE 1.10.11 и Wive-NG 5.2–5.3. Приложение различает поколения EasyWRT и тогда, когда форма входа открывается по отдельному адресу. После переподключения оно проверяет сохранённый профиль."
+  "releaseNotes": "Исправлена кнопка «Открыть панель» на TP-Link. Приложение проверяет вход по имени tplinkwifi.net и открывает рабочую страницу через Wi-Fi роутера, даже если на телефоне также включён мобильный интернет."
 }

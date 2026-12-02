@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 67,
-  "versionName": "0.29.5",
-  "size": 566352,
-  "sha256": "34f2efee4ada7f27d56f2364b3caa06ce1d34169cd4a3d8f93ac772f052d94fb",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.5.apk",
+  "versionCode": 68,
+  "versionName": "0.29.6",
+  "size": 566429,
+  "sha256": "cbb3ef26f261cb7acc55a90675583529757e9773cfdb141dddf83e1eee0663e5",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.6.apk",
   "reportUrl": "",
-  "releaseNotes": "При проблемах со связью SV Router подсказывает, как настроить роутер с включённым VPN на телефоне. Если Android блокирует доступ к Wi-Fi роутера, подсказка появится до входа в панель."
+  "releaseNotes": "При включённом для SV Router VPN вверху главного экрана появляется подсказка отключить его на время настройки."
 }

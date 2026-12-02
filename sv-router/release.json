@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 65,
-  "versionName": "0.29.3",
-  "size": 566198,
-  "sha256": "5604343bd69562869605710542e7fd19e87ca931de5c79ddea11033a92ac55f5",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.3.apk",
+  "versionCode": 66,
+  "versionName": "0.29.4",
+  "size": 566275,
+  "sha256": "67b57015e2927612959076a9e58f67829d936df653b15685e2990130eec221fa",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.4.apk",
   "reportUrl": "",
-  "releaseNotes": "Исправлена кнопка «Открыть панель» на Archer AX11000 V1. Теперь приложение распознаёт страницу входа по имени tplinkwifi.net и при первом открытии, когда модель роутера ещё неизвестна."
+  "releaseNotes": "На B-OptiX BO-RT622-G31-G2 исправлена кнопка «Открыть панель». При переходе на DHCP приложение очищает старый IP-адрес и маску. Если EasyWRT сохранила данные VPN или прежние DNS-серверы, приложение укажет это при проверке."
 }

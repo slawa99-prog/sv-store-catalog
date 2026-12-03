@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 68,
-  "versionName": "0.29.6",
-  "size": 566429,
-  "sha256": "cbb3ef26f261cb7acc55a90675583529757e9773cfdb141dddf83e1eee0663e5",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.29.6.apk",
+  "versionCode": 69,
+  "versionName": "0.30.0",
+  "size": 578794,
+  "sha256": "dc1d3410eadc7639fb4d92ae22c7f995ff73b8bcfbf0532c6eb165acd5d46209",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.30.0.apk",
   "reportUrl": "",
-  "releaseNotes": "При включённом для SV Router VPN вверху главного экрана появляется подсказка отключить его на время настройки."
+  "releaseNotes": "Расширена автонастройка российских D-Link DIR, DIR-X и моделей DWR и DWM с проводным подключением. Приложение распознаёт три семейства панелей и после сохранения проверяет DHCP и настройки Wi-Fi."
 }

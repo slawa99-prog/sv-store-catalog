@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 70,
-  "versionName": "0.31.0",
-  "size": 582967,
-  "sha256": "0069091e1f6d335f513f5bf487365b96d4c5c8efe7c911f4620ef7c8ac11c56b",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.31.0.apk",
+  "versionCode": 71,
+  "versionName": "0.32.0",
+  "size": 595399,
+  "sha256": "c56ebcc7025ba0f3708f1641b97e069e0d9d45c075ef30bc5cb8ad8f316bc7b8",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.32.0.apk",
   "reportUrl": "",
-  "releaseNotes": "Добавлены 32 модели и варианта D-Link. На российских прошивках поддерживаются DVG-N5402 и шесть моделей DSL с уже назначенным Ethernet WAN.\nРасширена настройка DIR, DWR, COVR, EAGLE и AQUILA с OpenWrt. На DIR-3040 и DIR-3060 приложение настраивает и проверяет все три радиомодуля."
+  "releaseNotes": "Добавлена автонастройка новых ревизий D-Link с OpenWrt, включая DIR-645, DIR-685 и DWR-961. Для старых штатных панелей D-Link появился помощник заполнения DHCP, Wi-Fi и пароля администратора. Перед сохранением можно проверить значения в панели."
 }

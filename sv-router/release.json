@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 74,
-  "versionName": "0.35.0",
-  "size": 628532,
-  "sha256": "727d801ea26b7f3746dd9a842fd22cac1984dcdad477b7b987d740e03918f9ed",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.35.0.apk",
+  "versionCode": 75,
+  "versionName": "0.35.1",
+  "size": 632705,
+  "sha256": "7b6ed15f74b904a6f98b79487d72907b5672243e63e7e0b06bbbfef83026ac59",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.35.1.apk",
   "reportUrl": "",
-  "releaseNotes": "Добавлена автонастройка домашних Huawei с панелями WS, AX и BE. Приложение настраивает проводной DHCP и Wi-Fi и повторно считывает параметры.\nРасширена поддержка старых Huawei HiLink с проводным WAN и несколькими профилями Wi-Fi."
+  "releaseNotes": "При настройке домашних Huawei по Wi-Fi приложение может продолжить через прежнюю сеть. Если роутер подтвердил сохранение, но оставил прежнее имя сети, приложение проверит его ещё раз и при необходимости один раз повторит сохранение Wi-Fi."
 }

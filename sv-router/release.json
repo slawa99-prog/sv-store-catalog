@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 75,
-  "versionName": "0.35.1",
-  "size": 632705,
-  "sha256": "7b6ed15f74b904a6f98b79487d72907b5672243e63e7e0b06bbbfef83026ac59",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.35.1.apk",
+  "versionCode": 76,
+  "versionName": "0.36.0",
+  "size": 640974,
+  "sha256": "2a94338b8794f69c579eaed519097a6fcb663d323325def6d1abac5678f3ccb9",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.36.0.apk",
   "reportUrl": "",
-  "releaseNotes": "При настройке домашних Huawei по Wi-Fi приложение может продолжить через прежнюю сеть. Если роутер подтвердил сохранение, но оставил прежнее имя сети, приложение проверит его ещё раз и при необходимости один раз повторит сохранение Wi-Fi."
+  "releaseNotes": "Расширена настройка Huawei по Wi-Fi для проводного интернета. Добавлены домашние Mesh, WS550, шлюзы с Ethernet WAN и стационарные 4G/5G в режиме Ethernet. Приложение проверяет сохранённые параметры и распознаёт отдельные страницы для диапазонов 2,4 и 5 ГГц."
 }

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 76,
-  "versionName": "0.36.0",
-  "size": 640974,
-  "sha256": "2a94338b8794f69c579eaed519097a6fcb663d323325def6d1abac5678f3ccb9",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.36.0.apk",
+  "versionCode": 77,
+  "versionName": "0.36.1",
+  "size": 641051,
+  "sha256": "c34f4b8a5623ad98f3a5cf30400910407d94873124bfb1bf083fa4bdb7fc7496",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.36.1.apk",
   "reportUrl": "",
-  "releaseNotes": "Расширена настройка Huawei по Wi-Fi для проводного интернета. Добавлены домашние Mesh, WS550, шлюзы с Ethernet WAN и стационарные 4G/5G в режиме Ethernet. Приложение проверяет сохранённые параметры и распознаёт отдельные страницы для диапазонов 2,4 и 5 ГГц."
+  "releaseNotes": "Нажмите на плашку VPN вверху главного экрана, чтобы узнать, как добавить SV Router в исключения. В подсказке есть общие шаги и пример для Happ на Android."
 }

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 73,
-  "versionName": "0.34.0",
-  "size": 616100,
-  "sha256": "ef19b397e36591ce8e79363875d73e993d7c6257017d82f6ec6c6c099b2dbd28",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.34.0.apk",
+  "versionCode": 74,
+  "versionName": "0.35.0",
+  "size": 628532,
+  "sha256": "727d801ea26b7f3746dd9a842fd22cac1984dcdad477b7b987d740e03918f9ed",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.35.0.apk",
   "reportUrl": "",
-  "releaseNotes": "На 14 дополнительных прошивках D-Link кнопка «Настроить роутер» сама сохраняет DHCP, Wi-Fi и пароль администратора. После подключения к новой сети приложение проверяет каждый диапазон, в том числе оба диапазона 5 ГГц у DIR-890L."
+  "releaseNotes": "Добавлена автонастройка домашних Huawei с панелями WS, AX и BE. Приложение настраивает проводной DHCP и Wi-Fi и повторно считывает параметры.\nРасширена поддержка старых Huawei HiLink с проводным WAN и несколькими профилями Wi-Fi."
 }

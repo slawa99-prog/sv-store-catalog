@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 72,
-  "versionName": "0.33.0",
-  "size": 599572,
-  "sha256": "3f283dd1556bad0de114a629a98f0ecc988292a0c62b3264fb2487ee87d88fcc",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.33.0.apk",
+  "versionCode": 73,
+  "versionName": "0.34.0",
+  "size": 616100,
+  "sha256": "ef19b397e36591ce8e79363875d73e993d7c6257017d82f6ec6c6c099b2dbd28",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.34.0.apk",
   "reportUrl": "",
-  "releaseNotes": "D-Link DIR-880L A1 с заводской прошивкой 1.08 WW B03 теперь настраивается одной кнопкой. Приложение настраивает DHCP, обе сети Wi-Fi и пароль панели, затем проверяет результат после подключения."
+  "releaseNotes": "На 14 дополнительных прошивках D-Link кнопка «Настроить роутер» сама сохраняет DHCP, Wi-Fi и пароль администратора. После подключения к новой сети приложение проверяет каждый диапазон, в том числе оба диапазона 5 ГГц у DIR-890L."
 }

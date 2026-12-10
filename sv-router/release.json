@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 78,
-  "versionName": "0.36.2",
-  "size": 641128,
-  "sha256": "edac5fe86aa4443fd7c6eb7dc21b01a4c600b870d5b2223fbc6bef39e636e126",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.36.2.apk",
+  "versionCode": 79,
+  "versionName": "0.36.3",
+  "size": 645301,
+  "sha256": "b092381d580177bab607b7a2a4f434fcb077603b958280a16c024f57b4bcce1e",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.36.3.apk",
   "reportUrl": "",
-  "releaseNotes": "После настройки внизу экрана закреплены две кнопки. Слева можно повторить проверку, справа — сразу перейти к следующему роутеру. Откроется пустая форма с курсором в поле квартиры."
+  "releaseNotes": "На SNR-CPE после смены пароля администратора приложение ждёт восстановления связи и продолжает настройку Wi-Fi. Прерванную настройку можно завершить с прежнего места. Сбрасывать роутер не требуется."
 }

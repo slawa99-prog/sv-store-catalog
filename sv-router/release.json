@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 79,
-  "versionName": "0.36.3",
-  "size": 645301,
-  "sha256": "b092381d580177bab607b7a2a4f434fcb077603b958280a16c024f57b4bcce1e",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.36.3.apk",
+  "versionCode": 80,
+  "versionName": "0.36.4",
+  "size": 645378,
+  "sha256": "d7cd3b51e1c80a76c933920889db35b4ed7c4102cfe5ce6add0abe9fd00ccca4",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.36.4.apk",
   "reportUrl": "",
-  "releaseNotes": "На SNR-CPE после смены пароля администратора приложение ждёт восстановления связи и продолжает настройку Wi-Fi. Прерванную настройку можно завершить с прежнего места. Сбрасывать роутер не требуется."
+  "releaseNotes": "Исправлен вход в TP-Link Archer AX1500 v1.20 со старыми прошивками. Приложение распознаёт панель при первом входе и при настройке с действующим паролем. При отказе панели технический отчёт показывает этап и код ответа."
 }

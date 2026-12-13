@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 80,
-  "versionName": "0.36.4",
-  "size": 645378,
-  "sha256": "d7cd3b51e1c80a76c933920889db35b4ed7c4102cfe5ce6add0abe9fd00ccca4",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.36.4.apk",
+  "versionCode": 86,
+  "versionName": "0.38.0",
+  "size": 822341,
+  "sha256": "1e3aa2219aebd79efde4ef59708d5d236af3ed5b936ed853ff07e861379b81ff",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.38.0.apk",
   "reportUrl": "",
-  "releaseNotes": "Исправлен вход в TP-Link Archer AX1500 v1.20 со старыми прошивками. Приложение распознаёт панель при первом входе и при настройке с действующим паролем. При отказе панели технический отчёт показывает этап и код ответа."
+  "releaseNotes": "Новый интерфейс Pulse в двух синих темах. Шапка остаётся на месте, ход настройки виден по шагам. Для показа QR-кода нажмите «Поделиться Wi-Fi» на экране результата."
 }

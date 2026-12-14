@@ -1,10 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 86,
-  "versionName": "0.38.0",
-  "size": 822341,
-  "sha256": "1e3aa2219aebd79efde4ef59708d5d236af3ed5b936ed853ff07e861379b81ff",
-  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.38.0.apk",
-  "reportUrl": "",
-  "releaseNotes": "Новый интерфейс Pulse в двух синих темах. Шапка остаётся на месте, ход настройки виден по шагам. Для показа QR-кода нажмите «Поделиться Wi-Fi» на экране результата."
+  "versionCode": 87,
+  "versionName": "0.38.1",
+  "size": 822418,
+  "sha256": "69b1e36376329e24cc1f4bc4a6d5c8dd1c4734e7a86741ccae4a9ee2b9d916f9",
+  "apkUrl": "https://raw.githubusercontent.com/slawa99-prog/sv-store-catalog/main/sv-router/SV-Router-0.38.1.apk",
+  "reportUrl": ""
 }
